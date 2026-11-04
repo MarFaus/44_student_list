@@ -1,5 +1,9 @@
 * text=auto eol=lf
 
+# Windows-скрипты должны оставаться с CRLF, иначе cmd.exe ломает синтаксис
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
 *.blade.php diff=html
 *.css diff=css
 *.html diff=html
