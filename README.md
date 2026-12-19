@@ -235,3 +235,7 @@ tests/Feature/
 - `prefers-reduced-motion` отключает анимации.
 
 Скриншоты: [список](docs/screenshots/students-index.jpg) · [форма](docs/screenshots/student-create.jpg) · [ошибки валидации](docs/screenshots/validation-errors.jpg).
+
+## Отчёт
+
+[docs/report/report.md](docs/report/report.md), Word-версия: `docs/report/Отчет_ПР44_Тестирование.docx`. Авторы: Глущенко, Мартыненко, Сулейменов.
